@@ -1,0 +1,12 @@
+# Recommended Python dependencies for the BioFusion workspace
+# These are conservative version ranges to preserve compatibility; pin exact versions if you need reproducible installs.
+jupyterlab>=3.0.0,<4.0.0
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+scikit-learn>=1.2.0,<2.0.0
+matplotlib>=3.6.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+catboost>=1.2.0,<1.3.0
+
+# Optional (for logging / experiment tracking)
+# mlflow>=2.0.0
